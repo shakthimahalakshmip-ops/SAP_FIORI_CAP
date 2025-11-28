@@ -1,0 +1,10 @@
+<core:FragmentDefinition
+xmlns="sap.m"
+xmlns:core="sap.ui.core"
+>
+<Menu id="m1">
+<MenuItem id="m2" text="Cutomer" icon="sap-icon://add-employee"/>
+<MenuItem id="m3" text="Setting" icon="sap-icon://contacts"/>
+<MenuItem id="m4" text="Decline" icon="sap-icon://log"/>
+</Menu>
+</core:FragmentDefinition> 

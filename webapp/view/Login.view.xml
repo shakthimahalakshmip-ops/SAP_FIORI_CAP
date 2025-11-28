@@ -1,0 +1,19 @@
+<mvc:View xmlns:launchpad="sap.ushell.ui.launchpad" xmlns:form="sap.ui.layout.form" controllerName="data.project1.controller.Login"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+   
+
+ <content>
+<VBox id="vb1" fitContainer="true">
+<form:SimpleForm id="_IDGenSimpleForm" xmlns:form="sap.ui.layout.form" title="Login" editable="true" layout="ResponsiveGridLayout">
+<Label text="User Name" id="u1"/>
+<Input xmlns="sap.m" id="t1" placeholder="Enter your name"/>
+<Label id="p1" text="Password"/>
+<Input id="t2" xmlns="sap.m" type="Password" placeholder="Enter your password" />
+<Button text="Signin" id="b1" type="Emphasized" press="Login()"/>
+</form:SimpleForm>
+</VBox>
+</content>
+</Page>
+</mvc:View>
